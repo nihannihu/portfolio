@@ -1,0 +1,27 @@
+# Mohammed Nihan (Nihan Nihu)
+
+> Canonical personal headquarters of Mohammed Nihan, known online as Nihan Nihu (@nihannihu / @nihannihuu), based in Bengaluru, Karnataka, India.
+
+## Executive Roles
+- **Founder, Chief Executive Officer (CEO) & Chief Systems Architect** — [BABELL GROUP](https://babellgroup.com/) (MSME: UDYAM-KR-03-0681404 · DPIIT Startup India · Bhaskar Registry: IN-0526-9460PZ)
+- **Founder & Chief Executive Officer (CEO)** — [Surgynex](https://surgynex.com/) (6-DOF spine surgical robotics `< 0.5 mm` precision & CT-free 2D-to-3D `512³` axial CBCT reconstruction in `0.64 s` for air-gapped operating rooms)
+- **Chief Technology Officer (CTO)** — [Scan AI Private Limited](https://scanai.health/) (Applied AI engineering and Onco-Navigator AI clinical vision models at `94%` anomaly detection / `97.64%` X-ray segmentation accuracy)
+- **Founder & CEO** — [Omniide](https://omniide.com/) (evolved into Babell Group)
+
+## Flagship Systems & Products
+- **Surgynex** (`https://surgynex.com/`): CT-free 2D-to-3D spine navigation & 6-DOF robotic guidance, tracker-free XVR registration (`0.74 mm` MTRE, `< 18 ms` latency).
+- **Omni Cero DROC** (`https://cero.omniide.com/`): India's first multi-brand Digital Radiography Operating Console unifying 11 global FPD brands, 30 FPS DSA, and offline DICOM PACS.
+- **Omni Rovis** (`https://rovis.omniide.com/`): Autonomous fluoroscopy ROI motion compensation platform (`< 0.35 mm` tracking lock, `< 14 ms` latency).
+- **Arogya Omni** (`https://arogya.omniide.com/`): ABDM M1–M4 and NHCX hospital OS with HL7 FHIR R4 and Fidelius encryption.
+- **Omni IDE v3.0.0** (`https://omniide.com/`): Local-native AI code editor rebuilt on VS Code core (`15,795+` clones across `120+` teams in 14 days).
+- **SyncGraph** (`https://syncgraph.omniide.com/`): Automated GitHub learning log & streak engine (`48,200+` verified commits).
+- **Project CID: Carriage No. 4** (`https://cid.nihu.in/`): Browser-based 3D forensic mystery & real-time 1–4 player co-op detective game built with React 19, Three.js / R3F, Rust/WASM DSP, and Cloudflare Durable Objects.
+
+## Canonical Links & Contact
+- Website: https://nihu.in/
+- Resume PDF: https://nihu.in/nihan-nihu-resume.pdf
+- Email: contact@nihu.in
+- Phone: +91-9845325913
+- LinkedIn: https://www.linkedin.com/in/nihan-nihu/
+- GitHub: https://github.com/nihannihu
+- Instagram: https://www.instagram.com/nihannihu/

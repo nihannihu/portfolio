@@ -4,41 +4,84 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://nihu.in/</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://nihu.in/assets/images/mohammed-nihan-systems-architect.jpeg</image:loc>
+      <image:caption>Mohammed Nihan (Nihan Nihu) — Founder &amp; CEO of Babell Group and Surgynex, CTO of Scan AI Pvt. Ltd.</image:caption>
+      <image:title>Mohammed Nihan Chief Systems Architect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/assets/images/mohammed-nihan-founder-ceo.jpeg</image:loc>
+      <image:caption>Mohammed Nihan — Founder &amp; CEO of Babell Group and Surgynex in Bengaluru</image:caption>
+      <image:title>Mohammed Nihan Founder and CEO</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/assets/images/nihan-nihu-ceo-babell-group.jpg</image:loc>
+      <image:caption>Nihan Nihu presenting Omni Rovis Autonomous Fluoroscopy Platform at Babell Group</image:caption>
+      <image:title>Nihan Nihu CEO Babell Group</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/assets/images/nihan-nihu-founder-portrait.png</image:loc>
+      <image:caption>Nihan Nihu — Founder and CEO inside Bengaluru research studio</image:caption>
+      <image:title>Nihan Nihu Founder Portrait</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://nihu.in/pfp.jpeg</image:loc>
-      <image:caption>Nihan Nihu — Full Stack Software Engineer</image:caption>
-      <image:title>Nihan Nihu Profile Picture</image:title>
+      <image:caption>Mohammed Nihan (Nihan Nihu) — Executive Portrait</image:caption>
+      <image:title>Mohammed Nihan Portrait</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/assets/images/mohammed-nihan-working-lab.jpeg</image:loc>
+      <image:caption>Mohammed Nihan collaborating with engineering partners at Bengaluru research lab</image:caption>
+      <image:title>Mohammed Nihan Research Lab</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/assets/images/babell-leadership-team.jpeg</image:loc>
+      <image:caption>Babell Group Executive Leadership — Mohammed Nihan (CEO) and Mohammed Bilal D (COO)</image:caption>
+      <image:title>Babell Group Executive Leadership</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/assets/images/babell-engineering-team.jpeg</image:loc>
+      <image:caption>Mohammed Nihan with Babell Group and Scan AI core engineering team</image:caption>
+      <image:title>Babell Group Core Engineering Team</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/assets/images/surgynex-hero.jpg</image:loc>
+      <image:caption>Surgynex 6-DOF Spine Surgical Robotics &amp; CT-Free Navigation Suite</image:caption>
+      <image:title>Surgynex Spine Robotics</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/assets/images/mohammed-nihan-operating-room-carm.png</image:loc>
+      <image:caption>Mohammed Nihan (Nihan Nihu) testing Surgynex &amp; Omni Cero software beside a hospital C-arm in Bengaluru</image:caption>
+      <image:title>Mohammed Nihan Hospital Operating Room Validation</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/assets/images/surgynex-or-live-laptop.png</image:loc>
+      <image:caption>Live Surgynex spine fluoroscopy and trajectory workstation inside an operating room</image:caption>
+      <image:title>Surgynex Live Operating Room Workstation</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/assets/images/babell-operating-theatre-team.png</image:loc>
+      <image:caption>Babell Group clinical engineering and surgical validation team in operating theatre</image:caption>
+      <image:title>Babell Group Operating Theatre Team</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/assets/images/omni-cero-live-fluoroscopy.png</image:loc>
+      <image:caption>Omni Cero DROC live C-arm fluoroscopy monitor with hand X-ray and spine pedicle screw imaging</image:caption>
+      <image:title>Omni Cero Live Fluoroscopy Display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/assets/images/cid-carriage-4.webp</image:loc>
+      <image:caption>Project CID: Carriage No. 4 — 3D Detective Game by Mohammed Nihan (cid.nihu.in)</image:caption>
+      <image:title>Project CID Carriage No. 4</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://nihu.in/omni/</loc>
-    <lastmod>2026-03-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://nihu.in/omni/logo.jpeg</image:loc>
-      <image:caption>Omni IDE Logo — Free AI-Powered Code Editor for Windows</image:caption>
-      <image:title>Omni IDE Logo</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://nihu.in/omni/architecture.png</image:loc>
-      <image:caption>Omni IDE Agentic Core Architecture — Hybrid AI Engine with Google Gemini and Ollama</image:caption>
-      <image:title>Omni IDE Architecture Diagram</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://nihu.in/omni/15kgitclone.png</image:loc>
-      <image:caption>Omni IDE GitHub Insights — 15,795 Clones in 14 Days</image:caption>
-      <image:title>Omni IDE Community Validation Proof</image:title>
-    </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://nihu.in/omni/logo.jpeg</video:thumbnail_loc>
-      <video:title>Omni IDE v3.0.0 Demo — AI-Powered Autonomous Coding</video:title>
-      <video:description>Watch Omni IDE v3.0.0 in action. The Omni-Agent autonomously writes, debugs, and runs code using Google Gemini API inside a Hardened Sandbox.</video:description>
-      <video:content_loc>https://nihu.in/omni/demo.mp4</video:content_loc>
-      <video:publication_date>2026-02-21</video:publication_date>
-    </video:video>
+    <loc>https://nihu.in/nihan-nihu-resume.pdf</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
