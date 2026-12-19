@@ -57,7 +57,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wdth,wght@8..144,100,400..600&family=Google+Sans+Code:wght@400;500&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=2.0" />
+  <link rel="stylesheet" href="style.css?v=2.1" />
 
   <!-- Comprehensive Structured Data Graph -->
   <script type="application/ld+json">
@@ -111,7 +111,6 @@
           "https://scanai.health/",
           "https://cid.nihu.in/",
           "https://nihu.in/redline/",
-          "https://github.com/nihannihu/redline-coast",
           "https://www.linkedin.com/in/nihan-nihu/",
           "https://github.com/nihannihu",
           "https://www.instagram.com/nihannihu/",
@@ -407,8 +406,8 @@
 
   <!-- Mobile Full-Viewport Portal Drawer -->
   <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
-    <div>
-      <div class="nav-inner" style="padding:0;">
+    <div class="mobile-drawer-top">
+      <div class="mobile-drawer-head">
         <span class="brand-lockup">
           <img src="assets/images/mohammed-nihan-logo.jpeg" alt="Mohammed Nihan" class="brand-avatar" />
           <span>Mohammed Nihan</span>
@@ -423,14 +422,15 @@
         <a href="#console" class="mobile-drawer-link">Systems Index</a>
         <a href="#mandate" class="mobile-drawer-link">Executive Mandate</a>
         <a href="#surgynex" class="mobile-drawer-link">Surgynex &amp; Omni Cero</a>
+        <a href="redline/" class="mobile-drawer-link">Redline Coast (Win64)</a>
         <a href="#cid" class="mobile-drawer-link">Project CID (cid.nihu.in)</a>
         <a href="#directory" class="mobile-drawer-link">Ventures Directory</a>
         <a href="#faq" class="mobile-drawer-link">FAQ</a>
       </div>
     </div>
-    <div style="display:flex; flex-direction:column; gap:10px;">
-      <a href="nihan-nihu-resume.pdf" target="_blank" rel="noopener" class="pill-secondary" style="width:100%;">View Executive Resume</a>
+    <div class="mobile-drawer-actions">
       <a href="#contact" class="pill-primary mobile-drawer-close-link" style="width:100%;">Contact Mohammed Nihan</a>
+      <a href="nihan-nihu-resume.pdf" target="_blank" rel="noopener" class="pill-secondary" style="width:100%;">View Executive Resume</a>
     </div>
   </div>
 
@@ -477,9 +477,10 @@
             <span class="stage-kicker">NIHAN // LIVE ARCHITECTURE &amp; VENTURE CONSOLE</span>
             <div class="stage-tabs" role="tablist" aria-label="Ventures and Flagship Systems">
               <button type="button" class="stage-tab is-active" role="tab" aria-selected="true" data-pillar="surgynex">01 · Surgynex</button>
-              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-pillar="scanai">02 · Scan AI Pvt. Ltd.</button>
+              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-pillar="scanai">02 · Scan AI</button>
               <button type="button" class="stage-tab" role="tab" aria-selected="false" data-pillar="omni">03 · Omni Systems</button>
-              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-pillar="cid">04 · Project CID</button>
+              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-pillar="redline">04 · Redline Coast</button>
+              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-pillar="cid">05 · Project CID</button>
             </div>
           </div>
 
@@ -856,7 +857,7 @@
 
           <article class="directory-col">
             <div class="directory-thumb">
-              <img src="assets/images/cid-sessions-court.webp" alt="Project CID Sessions Court and Arogya Omni healthcare platform" />
+              <img src="redline/boot_splash.png" alt="Redline Coast v1.0.0 — Autodromo Nazionale Monza Windows Game" />
             </div>
             <div class="directory-meta">3D WORLDS &amp; GAMES · CREATOR</div>
             <h3 class="font-display-card">Redline Coast &amp; Project CID</h3>
@@ -1195,6 +1196,46 @@
               alt: 'Mohammed Nihan CEO and Mohammed Bilal D COO of Babell Group',
               caption: 'Executive Leadership · Mohammed Nihan (CEO) & Mohammed Bilal D (COO)',
               badge: 'BABELL GROUP'
+            }
+          ]
+        },
+        redline: {
+          role: 'Creator & Architect · Windows Racing Game',
+          domain: 'nihu.in/redline',
+          title: 'Redline Coast v1.0.0',
+          desc: 'An open-world Mediterranean and Autodromo Nazionale Monza desktop driving game for Windows—built on Godot 4.8 Forward+ with 120 Hz Jolt Physics, AgX color science, AMD FSR 2.2, and multiplayer.',
+          primaryText: 'Explore Redline Coast',
+          primaryHref: 'redline/',
+          secondaryText: 'Download .exe (316 MB)',
+          secondaryHref: 'https://github.com/nihannihu/project-cid/releases/download/v1.0/RedlineCoast_Setup_v1.0.0.exe',
+          specs: [
+            { val: '120 Hz', label: 'Jolt 3D physics tick rate + interpolation' },
+            { val: '60+ FPS', label: 'Locked 1080p High on 4 GB RTX 2050' }
+          ],
+          views: [
+            {
+              id: 'monza',
+              label: 'Monza Splash',
+              img: 'redline/boot_splash.png',
+              alt: 'Redline Coast v1.0.0 at Autodromo Nazionale Monza',
+              caption: 'Autodromo Nazionale Monza · Created by Nihan · v1.0.0',
+              badge: 'GODOT 4.8 · WIN64'
+            },
+            {
+              id: 'lab',
+              label: 'OR Lab Proof',
+              pair: [
+                {
+                  img: 'assets/images/mohammed-nihan-operating-room-carm.png',
+                  alt: 'Mohammed Nihan testing C-arm software in hospital OR'
+                },
+                {
+                  img: 'assets/images/omni-cero-live-fluoroscopy.png',
+                  alt: 'Live C-arm fluoroscopy monitor'
+                }
+              ],
+              caption: 'From live hospital OR robotics to 120 Hz Windows racing physics',
+              badge: 'NIHU.IN LABS'
             }
           ]
         },
