@@ -16,6 +16,7 @@
 - **Omni IDE v3.0.0** (`https://omniide.com/`): Local-native AI code editor rebuilt on VS Code core (`15,795+` clones across `120+` teams in 14 days).
 - **SyncGraph** (`https://syncgraph.omniide.com/`): Automated GitHub learning log & streak engine (`48,200+` verified commits).
 - **Project CID: Carriage No. 4** (`https://cid.nihu.in/`): Browser-based 3D forensic mystery & real-time 1–4 player co-op detective game built with React 19, Three.js / R3F, Rust/WASM DSP, and Cloudflare Durable Objects.
+- **Redline Coast v1.0.0** (`https://nihu.in/redline/`): Open-world Mediterranean and Autodromo Nazionale Monza Windows racing game built on Godot 4.8 Forward+ and 120 Hz Jolt Physics with multiplayer support (`https://github.com/nihannihu/project-cid/releases/download/v1.0/RedlineCoast_Setup_v1.0.0.exe`).
 
 ## Canonical Links & Contact
 - Website: https://nihu.in/

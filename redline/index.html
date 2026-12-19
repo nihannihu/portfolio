@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3RP894PY58"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-3RP894PY58');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Redline Coast v1.0.0 — Open-World Racing Game for Windows | Created by Mohammed Nihan</title>
+  <meta name="title" content="Redline Coast v1.0.0 — Open-World Racing Game for Windows | Created by Mohammed Nihan" />
+  <meta name="description" content="Download Redline Coast v1.0.0 for Windows. An open-world Mediterranean and Autodromo Nazionale Monza driving game with 120 Hz Jolt Physics, Godot 4.8 Forward+, AgX, AMD FSR 2.2, and multiplayer — created by Mohammed Nihan (Nihan Nihu)." />
+  <meta name="keywords" content="Redline Coast, Redline Coast download, Redline Coast Windows game, Mohammed Nihan game, Nihan Nihu game, Godot 4.8 racing game, Jolt Physics 120 Hz, Forza style indie game, Autodromo Nazionale Monza, Baia di Sera" />
+  <meta name="author" content="Mohammed Nihan (Nihan Nihu)" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="canonical" href="https://nihu.in/redline/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nihu.in/redline/" />
+  <meta property="og:title" content="Redline Coast v1.0.0 — Windows Racing Game by Mohammed Nihan" />
+  <meta property="og:description" content="Mediterranean coastal cruising and Autodromo Nazionale Monza track action. Built with Godot 4.8 Forward+, 120 Hz Jolt Physics, AgX color science, and multiplayer." />
+  <meta property="og:image" content="https://nihu.in/redline/boot_splash.png" />
+  <meta property="og:image:alt" content="Redline Coast v1.0.0 — Autodromo Nazionale Monza splash screen" />
+  <meta property="og:site_name" content="Redline Coast — nihu.in" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://nihu.in/redline/" />
+  <meta name="twitter:title" content="Redline Coast v1.0.0 — Windows Racing Game by Mohammed Nihan" />
+  <meta name="twitter:description" content="Download Redline Coast v1.0.0 for Windows (316 MB). Built with Godot 4.8 Forward+, 120 Hz Jolt Physics, and multiplayer." />
+  <meta name="twitter:image" content="https://nihu.in/redline/boot_splash.png" />
+  <meta name="twitter:site" content="@nihannihuu" />
+  <meta name="twitter:creator" content="@nihannihuu" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="redline_icon_1024.png" />
+  <link rel="apple-touch-icon" href="redline_icon_1024.png" />
+
+  <!-- Fonts: Google Sans Flex + Google Sans Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wdth,wght@8..144,100,400..600&family=Google+Sans+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../style.css?v=2.0" />
+
+  <style>
+    .game-emblem {
+      width: 30px;
+      height: 30px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    .game-emblem-sm {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    .tier-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      border-top: 1px solid var(--hairline);
+    }
+    @media (min-width: 768px) {
+      .tier-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .tier-cell {
+        border-right: 1px solid var(--hairline);
+        padding: 24px 24px 4px;
+      }
+      .tier-cell:first-child {
+        padding-left: 0;
+      }
+      .tier-cell:last-child {
+        border-right: none;
+        padding-right: 0;
+      }
+    }
+    .tier-cell {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+    @media (min-width: 768px) {
+      .tier-cell {
+        border-bottom: none;
+      }
+    }
+    .code-panel {
+      background: #12141a;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 18px 20px;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      line-height: 1.7;
+      color: #e5e7eb;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .code-panel .k { color: #9ca3af; }
+    .code-panel .v { color: #ffffff; }
+    .emblem-showcase {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      background: #ffffff;
+      border-radius: 18px;
+      border: 1px solid var(--hairline);
+    }
+    .emblem-showcase img {
+      width: min(260px, 70%);
+      height: auto;
+      object-fit: contain;
+    }
+  </style>
+
+  <!-- Structured Data Graph -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://nihu.in/redline/#webpage",
+        "url": "https://nihu.in/redline/",
+        "name": "Redline Coast v1.0.0 — Windows Racing Game by Mohammed Nihan",
+        "isPartOf": { "@id": "https://nihu.in/#website" },
+        "primaryImageOfPage": { "@id": "https://nihu.in/redline/#splash" }
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://nihu.in/redline/#game",
+        "name": "Redline Coast",
+        "softwareVersion": "1.0.0",
+        "url": "https://nihu.in/redline/",
+        "downloadUrl": "https://github.com/nihannihu/project-cid/releases/download/v1.0/RedlineCoast_Setup_v1.0.0.exe",
+        "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+        "applicationCategory": "Game",
+        "gamePlatform": "PC (Windows)",
+        "genre": ["Racing", "Open World Driving", "Multiplayer"],
+        "description": "Open-world Mediterranean and Autodromo Nazionale Monza driving game for Windows built on Godot 4.8 Forward+ and 120 Hz Jolt Physics with AgX tone mapping, AMD FSR 2.2, and multiplayer.",
+        "author": {
+          "@type": "Person",
+          "name": "Mohammed Nihan",
+          "alternateName": "Nihan Nihu",
+          "url": "https://nihu.in/"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Mohammed Nihan",
+          "url": "https://nihu.in/"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        "image": [
+          { "@id": "https://nihu.in/redline/#splash" },
+          { "@id": "https://nihu.in/redline/#icon" }
+        ]
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://nihu.in/redline/#splash",
+        "contentUrl": "https://nihu.in/redline/boot_splash.png",
+        "url": "https://nihu.in/redline/boot_splash.png",
+        "name": "Redline Coast v1.0.0 — Autodromo Nazionale Monza",
+        "caption": "Redline Coast v1.0.0 boot splash at Autodromo Nazionale Monza, created by Mohammed Nihan"
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://nihu.in/redline/#icon",
+        "contentUrl": "https://nihu.in/redline/redline_icon_1024.png",
+        "url": "https://nihu.in/redline/redline_icon_1024.png",
+        "name": "Redline Coast Game Icon",
+        "caption": "Official Redline Coast desktop icon"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://nihu.in/redline/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I install Redline Coast on Windows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Download RedlineCoast_Setup_v1.0.0.exe (316 MB) from the official GitHub Release link on this page, run the Windows installer, and launch Redline Coast on Windows 10 or Windows 11 (64-bit)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What GPU and hardware specs does Redline Coast target?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Redline Coast is tuned first for 4 GB VRAM laptops such as the NVIDIA GeForce RTX 2050 with Intel i5-11260H and 16 GB RAM at 60+ FPS (1080p High, under 3.2 GB VRAM), scales to 120+ FPS at 1440p/4K Ultra on enthusiast RTX GPUs, and supports AMD Radeon, Intel Arc, GTX, and integrated GPUs via AMD FSR 2.2."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who created Redline Coast?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Redline Coast was created by Mohammed Nihan (Nihan Nihu), Founder & CEO of Babell Group and Surgynex and CTO of Scan AI Pvt. Ltd."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What engine and physics stack power Redline Coast?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Redline Coast runs on Godot 4.8 Vulkan Forward+ with 120 Hz Jolt Physics, physics interpolation, AgX color science, 2048-pixel directional shadows, SSR/SSAO/SSIL, AMD FSR 2.2 upscaling, and ENet multiplayer support."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Band 1: Sleek Single-Line Announcement Strip -->
+  <div class="announcement-strip">
+    <div class="announcement-inner">
+      <span class="micro-pill">V1.0.0 WINDOWS</span>
+      <span class="announcement-text-desktop">Redline Coast v1.0.0 · 120 Hz Jolt Physics · Godot 4.8 Forward+ · Created by Mohammed Nihan</span>
+      <span class="announcement-text-mobile">Redline Coast v1.0.0 · Windows</span>
+      <a href="https://github.com/nihannihu/project-cid/releases/download/v1.0/RedlineCoast_Setup_v1.0.0.exe" class="quiet-link">
+        Download .exe
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 3.5v8m0 0L4.5 8M8 11.5L11.5 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- Band 2: Translucent Sticky Navbar -->
+  <header class="site-nav">
+    <div class="container-wide nav-inner">
+      <a href="#top" class="brand-lockup" aria-label="Redline Coast home">
+        <img src="redline_icon_1024.png" alt="Redline Coast logo" class="game-emblem" />
+        <span>Redline Coast</span>
+        <span class="brand-sub">v1.0.0</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#showcase" class="nav-link">Showcase</a>
+        <a href="#physics" class="nav-link">Physics &amp; Engine</a>
+        <a href="#hardware" class="nav-link">Hardware Tiers</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="../" class="nav-link">nihu.in</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://github.com/nihannihu/redline-coast" target="_blank" rel="noopener" class="pill-compact pill-secondary nav-cta-desktop">GitHub</a>
+        <a href="https://github.com/nihannihu/project-cid/releases/download/v1.0/RedlineCoast_Setup_v1.0.0.exe" class="pill-compact pill-primary nav-cta-desktop">Download .exe</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuOpen" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Full-Viewport Portal Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div>
+      <div class="nav-inner" style="padding:0;">
+        <span class="brand-lockup">
+          <img src="redline_icon_1024.png" alt="Redline Coast" class="game-emblem" />
+          <span>Redline Coast</span>
+        </span>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuClose" aria-label="Close menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="#showcase" class="mobile-drawer-link">Game Showcase</a>
+        <a href="#physics" class="mobile-drawer-link">Physics &amp; Engine</a>
+        <a href="#hardware" class="mobile-drawer-link">Hardware Tiers</a>
+        <a href="#faq" class="mobile-drawer-link">FAQ</a>
+        <a href="../" class="mobile-drawer-link">Mohammed Nihan (nihu.in)</a>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:10px;">
+      <a href="https://github.com/nihannihu/project-cid/releases/download/v1.0/RedlineCoast_Setup_v1.0.0.exe" class="pill-primary" style="width:100%;">Download Redline Coast v1.0.0 (316 MB)</a>
+      <a href="https://github.com/nihannihu/redline-coast" target="_blank" rel="noopener" class="pill-secondary" style="width:100%;">View GitHub Repository</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Band 3: Pure Antigravity Atmospheric Hero -->
+    <section class="hero-band">
+      <canvas class="particle-canvas" id="heroParticles" aria-hidden="true"></canvas>
+
+      <div class="hero-center">
+        <div class="hero-identity">
+          <img src="redline_icon_1024.png" alt="Redline Coast emblem" class="game-emblem-sm" />
+          <span>Redline Coast</span>
+          <span style="color:var(--ink-secondary);">v1.0.0</span>
+          <span class="hero-identity-org" style="width:100%; margin-top:2px;">WINDOWS 10/11 · CREATED BY MOHAMMED NIHAN</span>
+        </div>
+
+        <h1 class="font-display-hero">
+          Mediterranean roads.<br />120 Hz physics.
+        </h1>
+
+        <p class="hero-subtitle">
+          A desktop 3D driving and track game for Windows—pairing Autodromo Nazionale Monza and coastal sim-cade drifting with Godot 4.8 Forward+, Jolt Physics, and multiplayer.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="https://github.com/nihannihu/project-cid/releases/download/v1.0/RedlineCoast_Setup_v1.0.0.exe" class="pill-primary">
+            Download for Windows (316 MB)
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 3v8.5m0 0L4.5 8M8 11.5L11.5 8M3 13.5h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#showcase" class="pill-secondary">Inspect Specs &amp; Build</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 4: Monumental Dark Obsidian Interactive Game Stage -->
+    <section id="showcase" class="stage-section">
+      <div class="container-wide">
+        <div class="obsidian-stage">
+          <div class="obsidian-glow" aria-hidden="true"></div>
+
+          <div class="stage-header-bar">
+            <span class="stage-kicker">REDLINE COAST // V1.0.0 WINDOWS DESKTOP BUILD</span>
+            <div class="stage-tabs" role="tablist" aria-label="Game views">
+              <button type="button" class="stage-tab is-active" role="tab" aria-selected="true" data-tab="monza">01 · Monza &amp; Splash</button>
+              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-tab="physics">02 · 120 Hz Jolt</button>
+              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-tab="multiplayer">03 · Multiplayer</button>
+              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-tab="installer">04 · Setup .exe</button>
+            </div>
+          </div>
+
+          <div class="stage-window">
+            <div class="stage-window-grid">
+              <div class="stage-window-copy">
+                <div>
+                  <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 12px; margin-bottom:16px;">
+                    <span class="micro-pill-soft" id="stagePill">Autodromo Nazionale Monza · v1.0.0</span>
+                    <span class="font-mono-meta" style="color:var(--ink-muted);" id="stageMetaRight">WINDOWS X64</span>
+                  </div>
+
+                  <h2 class="font-display-section" id="stageTitle">Sim-cade drifting at 120 Hz physics ticks.</h2>
+                  <p style="margin-top:14px; color:var(--ink-secondary); font-size:15.5px; line-height:1.6;" id="stageDesc">
+                    Built on Godot 4.8 Forward+ with Jolt Physics interpolation, AgX color science, and AMD FSR 2.2—engineered to hold a locked 60+ FPS even on 4 GB VRAM RTX 2050 laptops.
+                  </p>
+                </div>
+
+                <div>
+                  <div class="stage-spec-strip" id="stageSpecs">
+                    <div>
+                      <div class="stage-spec-val tabular-nums">120 Hz</div>
+                      <div class="stage-spec-label">Jolt 3D physics tick rate</div>
+                    </div>
+                    <div>
+                      <div class="stage-spec-val tabular-nums">316.1 MB</div>
+                      <div class="stage-spec-label">Standalone Windows installer</div>
+                    </div>
+                  </div>
+
+                  <div style="margin-top:24px; display:flex; flex-wrap:wrap; gap:10px;">
+                    <a href="https://github.com/nihannihu/project-cid/releases/download/v1.0/RedlineCoast_Setup_v1.0.0.exe" class="pill-primary" id="stagePrimaryCta">
+                      Download Setup .exe
+                      <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M8 3v8.5m0 0L4.5 8M8 11.5L11.5 8M3 13.5h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </a>
+                    <a href="https://github.com/nihannihu/redline-coast" target="_blank" rel="noopener" class="pill-secondary">GitHub Source</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-window-media">
+                <div id="stageMediaBox">
+                  <div class="stage-media-frame">
+                    <img src="boot_splash.png" alt="Redline Coast v1.0.0 at Autodromo Nazionale Monza" />
+                  </div>
+                </div>
+                <div class="stage-media-caption">
+                  <span id="stageCaption">Autodromo Nazionale Monza · Created by Nihan · v1.0.0</span>
+                  <span class="font-mono-meta" id="stageBadge" style="color:var(--ink-muted);">GODOT 4.8 · FORWARD+</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 5: Parabolic Curved Icon Arc + Manifesto + Hairline Metrics -->
+    <section class="section-pad" style="padding-top:0;">
+      <div class="container-content">
+        <div class="arc-row" aria-hidden="true">
+          <div class="arc-medallion arc-item-0" title="120 Hz Physics">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 12l4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <div class="arc-medallion arc-item-1" title="Vulkan Forward+">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3l8 16H4L12 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="arc-medallion arc-item-2" title="AgX Tone Mapping">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <div class="arc-medallion arc-item-3" title="AMD FSR 2.2">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 15l3-3 2 2 3-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="arc-medallion arc-item-4" title="Redline Coast">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 17a7 7 0 0114 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 17l3.5-5.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <div class="arc-medallion arc-item-5" title="ENet Multiplayer">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="7" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M10 12h4" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <div class="arc-medallion arc-item-6" title="V10 Acoustics">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 14v-4M8 17V7M12 19V5M16 16V8M20 13v-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <div class="arc-medallion arc-item-7" title="Monza & Baia di Sera">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 18c4-10 12-2 16-12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <div class="arc-medallion arc-item-8" title="Windows Setup">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="13" y="4" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="4" y="13" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="13" y="13" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+        </div>
+
+        <div class="manifesto-grid">
+          <h2 class="font-display-manifesto" style="max-width:840px;">
+            Forza-grade atmosphere, crisp sim-cade drifting, and real-time multiplayer—without needing a 24 GB GPU.
+          </h2>
+
+          <a href="../" class="manifesto-portrait-card" style="transition: background-color 0.16s ease;">
+            <div class="manifesto-portrait-thumb">
+              <img src="../assets/images/mohammed-nihan-logo.jpeg" alt="Mohammed Nihan (Nihan Nihu) — Creator of Redline Coast" style="object-position:center;" />
+            </div>
+            <div>
+              <div style="font-weight:500; font-size:15.5px; color:var(--ink-primary);">Created by Mohammed Nihan</div>
+              <div style="font-size:13.5px; color:var(--ink-secondary); margin-top:2px;">Nihan Nihu · nihu.in</div>
+              <div class="font-mono-meta" style="color:var(--ink-muted); margin-top:6px;">VIEW CREATOR PROFILE &rarr;</div>
+            </div>
+          </a>
+        </div>
+
+        <div class="metrics-strip">
+          <div class="metric-cell">
+            <div class="metric-value tabular-nums">120 Hz</div>
+            <div class="metric-label">Jolt 3D physics tick rate with interpolation</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value tabular-nums">60+ FPS</div>
+            <div class="metric-label">Locked 1080p High on 4 GB RTX 2050</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value tabular-nums">316 MB</div>
+            <div class="metric-label">Standalone Windows 10/11 setup installer</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value tabular-nums">FSR 2.2</div>
+            <div class="metric-label">Vulkan Forward+ with AgX &amp; SSR/SSAO/SSIL</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 6: Spacious 2-Column Alternating Feature Explorer -->
+    <section id="physics" class="container-content explorer-stack">
+      <!-- Row 1: Driving, Multiplayer & Identity -->
+      <div class="explorer-row">
+        <div class="explorer-copy">
+          <span class="micro-pill-soft">Open World &amp; Track</span>
+          <h2 class="font-display-section" style="margin-top:16px;">Built for effortless slides and social convoys.</h2>
+          <p class="explorer-body">
+            Redline Coast blends Mediterranean coastal roads in Baia di Sera with full-throttle laps on Autodromo Nazionale Monza—backed by 120 Hz raycast suspension, 360° orbit camera, and multiplayer sessions.
+          </p>
+          <div class="spec-list">
+            <div class="spec-row">
+              <span class="spec-num">01</span>
+              <div class="spec-text"><strong>Sim-Cade Drifting</strong> <span>— Forgiving slip-angle physics with 120 Hz Jolt suspension</span></div>
+            </div>
+            <div class="spec-row">
+              <span class="spec-num">02</span>
+              <div class="spec-text"><strong>Multiplayer Ready</strong> <span>— ENet snapshot architecture for freeroam convoys &amp; races</span></div>
+            </div>
+            <div class="spec-row">
+              <span class="spec-num">03</span>
+              <div class="spec-text"><strong>V10 Acoustics</strong> <span>— Layered engine audio, turbo flutter &amp; tunnel reverb</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="explorer-media">
+          <div class="stage-panel-light">
+            <div class="emblem-showcase">
+              <img src="redline_icon_1024.png" alt="Redline Coast Official Game Icon" />
+            </div>
+            <div class="stage-panel-meta">
+              <span>Official Desktop Icon · Redline Coast v1.0.0</span>
+              <span class="font-mono-meta">WIN64 STANDALONE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 2: Dark Obsidian Engine & Hardware Stage -->
+      <div id="hardware" class="explorer-row is-reversed">
+        <div class="explorer-copy">
+          <span class="micro-pill-soft">Engine &amp; VRAM Budget</span>
+          <h2 class="font-display-section" style="margin-top:16px;">Photorealism tuned inside 3.2 GB VRAM.</h2>
+          <p class="explorer-body">
+            Every shader, reflection probe, and shadow cascade is budgeted around a 4 GB NVIDIA RTX 2050 laptop baseline first—then scales effortlessly up to 120+ FPS at 1440p/4K Ultra on enthusiast RTX hardware.
+          </p>
+          <div style="margin-top:26px; display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="https://github.com/nihannihu/project-cid/releases/download/v1.0/RedlineCoast_Setup_v1.0.0.exe" class="pill-primary">Download v1.0.0 .exe</a>
+            <a href="https://github.com/nihannihu/redline-coast" target="_blank" rel="noopener" class="pill-secondary">Explore Docs on GitHub</a>
+          </div>
+        </div>
+
+        <div class="explorer-media">
+          <div class="stage-panel-dark">
+            <div class="obsidian-glow" aria-hidden="true"></div>
+            <div style="position:relative; z-index:2;">
+              <div class="font-mono-meta" style="color:var(--ink-muted-dark); margin-bottom:14px;">PROJECT.GODOT // VERIFIED RUNTIME PROFILE</div>
+              <pre class="code-panel"><span class="k">[application]</span>
+<span class="k">config/name</span>=<span class="v">"Redline Coast"</span>
+<span class="k">config/version</span>=<span class="v">"1.0.0"</span>
+<span class="k">config/features</span>=<span class="v">PackedStringArray("4.8", "Forward Plus")</span>
+
+<span class="k">[physics]</span>
+<span class="k">common/physics_ticks_per_second</span>=<span class="v">120</span>
+<span class="k">3d/physics_engine</span>=<span class="v">"Jolt Physics"</span>
+<span class="k">common/physics_interpolation</span>=<span class="v">true</span>
+
+<span class="k">[rendering]</span>
+<span class="k">scaling_3d/mode</span>=<span class="v">2 (AMD FSR 2.2)</span>  <span class="k">scale</span>=<span class="v">0.77</span>
+<span class="k">directional_shadow/size</span>=<span class="v">2048</span>  <span class="k">ssao + ssil + ssr</span>=<span class="v">enabled</span></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hairline Hardware Tier Breakdown -->
+      <div>
+        <span class="micro-pill-soft">Hardware Matrix</span>
+        <h2 class="font-display-section" style="margin-top:14px; margin-bottom:28px;">Verified across GPU tiers.</h2>
+        <div class="tier-grid">
+          <div class="tier-cell">
+            <div class="font-mono-meta" style="color:var(--ink-muted);">1ST PRIORITY TARGET</div>
+            <h3 class="font-display-card" style="margin-top:8px;">RTX 2050 (4 GB VRAM)</h3>
+            <p style="margin-top:8px; font-size:14.5px; color:var(--ink-secondary); line-height:1.55;">
+              60+ FPS locked @ 1080p High (&le; 3.2 GB VRAM) with Intel i5-11260H, 16 GB RAM, Vulkan Forward+, AgX, SSR, SSAO, and FSR 2.2 Quality.
+            </p>
+          </div>
+          <div class="tier-cell">
+            <div class="font-mono-meta" style="color:var(--ink-muted);">ENTHUSIAST RTX</div>
+            <h3 class="font-display-card" style="margin-top:8px;">RTX 3060 – 4090</h3>
+            <p style="margin-top:8px; font-size:14.5px; color:var(--ink-secondary); line-height:1.55;">
+              120+ FPS @ 1440p / 4K Ultra with native resolution rendering, global illumination, and maximum reflection fidelity.
+            </p>
+          </div>
+          <div class="tier-cell">
+            <div class="font-mono-meta" style="color:var(--ink-muted);">UNIVERSAL PC</div>
+            <h3 class="font-display-card" style="margin-top:8px;">Radeon / Arc / GTX</h3>
+            <p style="margin-top:8px; font-size:14.5px; color:var(--ink-secondary); line-height:1.55;">
+              60 FPS @ 720p–1080p Low/Med with dynamic shadow resolution and FSR 2.2 Balanced upscaling across AMD, Intel, and older NVIDIA cards.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 7: Hairline FAQ Accordion -->
+    <section id="faq" class="faq-band">
+      <div class="container-content">
+        <div class="faq-grid">
+          <div class="faq-aside">
+            <span class="micro-pill-soft">Player Guide</span>
+            <h2 class="font-display-section" style="margin-top:16px;">Questions &amp; setup.</h2>
+            <p style="margin-top:14px; color:var(--ink-secondary); font-size:15.5px; line-height:1.6;">
+              Installer verification, Windows requirements, and architecture details for Redline Coast v1.0.0.
+            </p>
+            <div style="margin-top:24px;">
+              <a href="https://github.com/nihannihu/project-cid/releases/download/v1.0/RedlineCoast_Setup_v1.0.0.exe" class="pill-secondary">Download v1.0.0 .exe</a>
+            </div>
+          </div>
+
+          <div class="faq-list" id="faqAccordion">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span>How do I install Redline Coast on Windows?</span>
+                <span class="faq-icon" aria-hidden="true">&minus;</span>
+              </button>
+              <div class="faq-panel">
+                Download <strong>RedlineCoast_Setup_v1.0.0.exe</strong> (316.1 MB) from the official GitHub Release button on this page, run the installer, and launch Redline Coast on Windows 10 or Windows 11 (64-bit).
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>What GPU and hardware specs does Redline Coast target?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" hidden>
+                Redline Coast is tuned first for 4 GB VRAM laptops such as the NVIDIA GeForce RTX 2050 with Intel i5-11260H and 16 GB RAM at 60+ FPS (1080p High, under 3.2 GB VRAM), scales to 120+ FPS at 1440p/4K Ultra on enthusiast RTX GPUs, and supports AMD Radeon, Intel Arc, GTX, and integrated GPUs via AMD FSR 2.2.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Who created Redline Coast?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" hidden>
+                Redline Coast was created by Mohammed Nihan (Nihan Nihu), Founder &amp; CEO of Babell Group and Surgynex and CTO of Scan AI Pvt. Ltd.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>What engine and physics stack power Redline Coast?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" hidden>
+                Redline Coast runs on Godot 4.8 Vulkan Forward+ with 120 Hz Jolt Physics, physics interpolation, AgX color science, 2048-pixel directional shadows, SSR/SSAO/SSIL, AMD FSR 2.2 upscaling, and ENet multiplayer support.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 8: Dark Particle Closing CTA -->
+    <section class="closing-cta-wrap">
+      <div class="container-wide">
+        <div class="closing-cta-card">
+          <canvas class="particle-canvas" id="closingParticles" aria-hidden="true"></canvas>
+
+          <div class="closing-cta-inner">
+            <span class="font-mono-meta" style="color:var(--ink-muted-dark); display:block; margin-bottom:14px;">SHA-256: D268548D21D3EA34DD9A542901EFE676B8217B6BDE23E0C40E999DDE228988A8</span>
+            <h2 class="font-display-manifesto" style="color:#ffffff;">
+              Start the engine. Own the coast.
+            </h2>
+            <p class="closing-cta-sub">
+              Download the standalone v1.0.0 Windows installer directly from GitHub Releases and hit Monza or Baia di Sera in minutes.
+            </p>
+            <div class="closing-cta-actions">
+              <a href="https://github.com/nihannihu/project-cid/releases/download/v1.0/RedlineCoast_Setup_v1.0.0.exe" class="pill-inverse-primary">Download RedlineCoast_Setup_v1.0.0.exe</a>
+              <a href="https://github.com/nihannihu/redline-coast" target="_blank" rel="noopener" class="pill-inverse-frosted">View on GitHub</a>
+              <a href="../" class="pill-inverse-frosted">Creator · nihu.in</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Oversized Wordmark Footer -->
+  <footer class="site-footer">
+    <div class="container-wide">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-lockup" style="margin-bottom:14px;">
+            <img src="redline_icon_1024.png" alt="Redline Coast" class="game-emblem" />
+            <span>Redline Coast</span>
+          </div>
+          <p style="font-size:14.5px; color:var(--ink-secondary); max-width:300px; line-height:1.55;">
+            Windows 3D open-world racing &amp; track game built on Godot 4.8 Forward+ and 120 Hz Jolt Physics. Created by Mohammed Nihan.
+          </p>
+        </div>
+
+        <div class="footer-cols">
+          <div>
+            <div class="footer-col-title">Download</div>
+            <ul class="footer-col-list">
+              <li><a href="https://github.com/nihannihu/project-cid/releases/download/v1.0/RedlineCoast_Setup_v1.0.0.exe">Windows Setup v1.0.0</a></li>
+              <li><a href="https://github.com/nihannihu/redline-coast" target="_blank" rel="noopener">GitHub Repository</a></li>
+              <li><a href="#hardware">Hardware Matrix</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-col-title">Creator</div>
+            <ul class="footer-col-list">
+              <li><a href="../">Mohammed Nihan (nihu.in)</a></li>
+              <li><a href="https://babellgroup.com/" target="_blank" rel="noopener">Babell Group</a></li>
+              <li><a href="https://surgynex.com/" target="_blank" rel="noopener">Surgynex</a></li>
+              <li><a href="https://scanai.health/" target="_blank" rel="noopener">Scan AI Pvt. Ltd.</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-col-title">Other Worlds</div>
+            <ul class="footer-col-list">
+              <li><a href="https://cid.nihu.in/" target="_blank" rel="noopener">Project CID</a></li>
+              <li><a href="https://omniide.com/" target="_blank" rel="noopener">Omniide</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-col-title">Connect</div>
+            <ul class="footer-col-list">
+              <li><a href="https://www.linkedin.com/in/nihan-nihu/" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="https://github.com/nihannihu" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="mailto:contact@nihu.in">contact@nihu.in</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <svg class="footer-wordmark-svg" viewBox="0 0 1200 220" fill="none">
+          <text x="50%" y="168" text-anchor="middle" fill="#121317"
+            font-family="'Google Sans Flex', 'Google Sans', sans-serif"
+            font-size="146" font-weight="450" letter-spacing="-4"
+            style="font-variation-settings: 'wdth' 100, 'opsz' 144;">REDLINE COAST</text>
+        </svg>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Redline Coast · Created by Mohammed Nihan (Nihan Nihu).</span>
+        <span class="font-mono-meta">GODOT 4.8 FORWARD+ · JOLT 120 HZ · WINDOWS X64</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Mobile drawer
+      const drawer = document.getElementById('mobileDrawer');
+      const openBtn = document.getElementById('mobileMenuOpen');
+      const closeBtn = document.getElementById('mobileMenuClose');
+      function setDrawer(open) {
+        drawer.classList.toggle('is-open', open);
+        openBtn.setAttribute('aria-expanded', String(open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+      openBtn.addEventListener('click', () => setDrawer(true));
+      closeBtn.addEventListener('click', () => setDrawer(false));
+      drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setDrawer(false)));
+
+      // Stage tab switcher
+      const stageData = {
+        monza: {
+          pill: 'Autodromo Nazionale Monza · v1.0.0',
+          metaRight: 'WINDOWS X64',
+          title: 'Sim-cade drifting at 120 Hz physics ticks.',
+          desc: 'Built on Godot 4.8 Forward+ with Jolt Physics interpolation, AgX color science, and AMD FSR 2.2—engineered to hold a locked 60+ FPS even on 4 GB VRAM RTX 2050 laptops.',
+          specs: [
+            { val: '120 Hz', label: 'Jolt 3D physics tick rate' },
+            { val: '316.1 MB', label: 'Standalone Windows installer' }
+          ],
+          media: '<div class="stage-media-frame"><img src="boot_splash.png" alt="Redline Coast v1.0.0 at Autodromo Nazionale Monza" /></div>',
+          caption: 'Autodromo Nazionale Monza · Created by Nihan · v1.0.0',
+          badge: 'GODOT 4.8 · FORWARD+'
+        },
+        physics: {
+          pill: 'Jolt 3D Physics & Rendering',
+          metaRight: 'VULKAN + AGX',
+          title: 'Responsive grip, weight transfer, and V10 roar.',
+          desc: '120 Hz raycast suspension with interpolated chassis motion, directional 2048px shadows, SSR wet asphalt reflections, SSAO/SSIL depth, and layered engine acoustics.',
+          specs: [
+            { val: '0.77x', label: 'AMD FSR 2.2 dynamic scaling' },
+            { val: '≤ 3.2 GB', label: 'VRAM ceiling on 1080p High' }
+          ],
+          media: '<div class="stage-media-frame"><img src="boot_splash.png" alt="Redline Coast supercar rendering with Vulkan Forward+ and AgX" /></div>',
+          caption: 'Vulkan Forward+ · AgX Color Science · 4K Cascaded Shadow Profile',
+          badge: '120 HZ INTERPOLATED'
+        },
+        multiplayer: {
+          pill: 'ENet Multiplayer Cruising',
+          metaRight: 'FREEROAM & RACES',
+          title: 'Convoy across Baia di Sera with friends.',
+          desc: 'Jump into freeroam convoys, head-to-head sprints, tandem drift battles, and car meets powered by low-latency ENet snapshot synchronization.',
+          specs: [
+            { val: 'ENet', label: 'Real-time snapshot multiplayer' },
+            { val: '1.6 × 1.6 km', label: 'Baia di Sera Zone 01 + Monza' }
+          ],
+          media: '<div class="stage-media-frame"><img src="boot_splash.png" alt="Redline Coast multiplayer driving stage" /></div>',
+          caption: 'Freeroam Convoys · Tandem Drift · Head-to-Head Sprints',
+          badge: 'MULTIPLAYER SUPPORTED'
+        },
+        installer: {
+          pill: 'Official Windows Installer',
+          metaRight: 'REDLINECOAST_SETUP_V1.0.0.EXE',
+          title: 'Ready for Windows 10 & Windows 11.',
+          desc: 'Single standalone Inno Setup installer packaged directly from the verified v1.0 GitHub Release. No external launcher or account required.',
+          specs: [
+            { val: '316.1 MB', label: 'Exact release binary size' },
+            { val: 'Win 10 / 11', label: '64-bit desktop installer' }
+          ],
+          media: '<div class="emblem-showcase" style="aspect-ratio:16/10;"><img src="redline_icon_1024.png" alt="Redline Coast Windows Installer Icon" style="width:180px;" /></div>',
+          caption: 'RedlineCoast_Setup_v1.0.0.exe · Direct GitHub Release',
+          badge: 'SHA-256 VERIFIED'
+        }
+      };
+
+      const stageTabs = document.querySelectorAll('.stage-tab[data-tab]');
+      const stagePill = document.getElementById('stagePill');
+      const stageMetaRight = document.getElementById('stageMetaRight');
+      const stageTitle = document.getElementById('stageTitle');
+      const stageDesc = document.getElementById('stageDesc');
+      const stageSpecs = document.getElementById('stageSpecs');
+      const stageMediaBox = document.getElementById('stageMediaBox');
+      const stageCaption = document.getElementById('stageCaption');
+      const stageBadge = document.getElementById('stageBadge');
+
+      stageTabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const d = stageData[btn.dataset.tab];
+          if (!d) return;
+          stageTabs.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-selected', String(active));
+          });
+          stagePill.textContent = d.pill;
+          stageMetaRight.textContent = d.metaRight;
+          stageTitle.textContent = d.title;
+          stageDesc.textContent = d.desc;
+          stageSpecs.innerHTML = d.specs.map((s) =>
+            `<div><div class="stage-spec-val tabular-nums">${s.val}</div><div class="stage-spec-label">${s.label}</div></div>`
+          ).join('');
+          stageMediaBox.innerHTML = d.media;
+          stageCaption.textContent = d.caption;
+          stageBadge.textContent = d.badge;
+        });
+      });
+
+      // FAQ Accordion
+      const faqItems = document.querySelectorAll('#faqAccordion .faq-item');
+      faqItems.forEach((item) => {
+        const trigger = item.querySelector('.faq-trigger');
+        const panel = item.querySelector('.faq-panel');
+        const icon = item.querySelector('.faq-icon');
+        trigger.addEventListener('click', () => {
+          const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+          faqItems.forEach((other) => {
+            other.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+            other.querySelector('.faq-panel').hidden = true;
+            other.querySelector('.faq-icon').innerHTML = '+';
+          });
+          if (!isOpen) {
+            trigger.setAttribute('aria-expanded', 'true');
+            panel.hidden = false;
+            icon.innerHTML = '&minus;';
+          }
+        });
+      });
+
+      // Sparse Ambient Particles
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function initParticles(canvasId, theme) {
+        const canvas = document.getElementById(canvasId);
+        if (!canvas || reducedMotion) return;
+        const ctx = canvas.getContext('2d');
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        let width = 0, height = 0;
+        const pointer = { x: -9999, y: -9999 };
+        const count = 58;
+        const particles = [];
+
+        function spawnPoint() {
+          let x = Math.random() * width;
+          let y = Math.random() * height;
+          if (theme === 'light') {
+            const cx = width * 0.5, cy = height * 0.48;
+            if (Math.abs(x - cx) < width * 0.24 && Math.abs(y - cy) < height * 0.24) {
+              x = x < cx ? Math.random() * width * 0.24 : width * (0.76 + Math.random() * 0.24);
+            }
+          }
+          return {
+            x, y,
+            vx: (Math.random() - 0.5) * 0.28,
+            vy: (Math.random() - 0.5) * 0.24,
+            r: 1.0 + Math.random() * 0.8,
+            alpha: theme === 'light' ? 0.14 + Math.random() * 0.18 : 0.22 + Math.random() * 0.28
+          };
+        }
+
+        function resize() {
+          const rect = canvas.parentElement.getBoundingClientRect();
+          width = rect.width;
+          height = rect.height;
+          canvas.width = width * dpr;
+          canvas.height = height * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          particles.length = 0;
+          for (let i = 0; i < count; i++) particles.push(spawnPoint());
+        }
+
+        const host = canvas.parentElement;
+        host.addEventListener('pointermove', (e) => {
+          const rect = host.getBoundingClientRect();
+          pointer.x = e.clientX - rect.left;
+          pointer.y = e.clientY - rect.top;
+        });
+        host.addEventListener('pointerleave', () => {
+          pointer.x = -9999;
+          pointer.y = -9999;
+        });
+
+        function tick() {
+          ctx.clearRect(0, 0, width, height);
+          for (const p of particles) {
+            const dx = p.x - pointer.x;
+            const dy = p.y - pointer.y;
+            const distSq = dx * dx + dy * dy;
+            if (distSq < 11000 && distSq > 1) {
+              const dist = Math.sqrt(distSq);
+              const force = (105 - dist) / 105;
+              p.x += (dx / dist) * force * 1.6;
+              p.y += (dy / dist) * force * 1.6;
+            }
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.x < -10) p.x = width + 10;
+            if (p.x > width + 10) p.x = -10;
+            if (p.y < -10) p.y = height + 10;
+            if (p.y > height + 10) p.y = -10;
+
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = theme === 'light'
+              ? `rgba(18, 19, 23, ${p.alpha})`
+              : `rgba(183, 191, 217, ${p.alpha})`;
+            ctx.fill();
+          }
+          requestAnimationFrame(tick);
+        }
+
+        resize();
+        window.addEventListener('resize', resize);
+        requestAnimationFrame(tick);
+      }
+
+      initParticles('heroParticles', 'light');
+      initParticles('closingParticles', 'dark');
+    })();
+  </script>
+</body>
+</html>

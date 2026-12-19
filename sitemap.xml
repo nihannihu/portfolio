@@ -79,6 +79,22 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nihu.in/redline/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://nihu.in/redline/boot_splash.png</image:loc>
+      <image:caption>Redline Coast v1.0.0 — Autodromo Nazionale Monza Windows Driving Game by Mohammed Nihan</image:caption>
+      <image:title>Redline Coast Boot Splash</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nihu.in/redline/redline_icon_1024.png</image:loc>
+      <image:caption>Redline Coast Official Desktop Game Logo</image:caption>
+      <image:title>Redline Coast Icon</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nihu.in/nihan-nihu-resume.pdf</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
